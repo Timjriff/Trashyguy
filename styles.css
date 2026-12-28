@@ -26,4 +26,7 @@ nav a:hover{color:var(--green)}
 .hero{height:calc(100svh - 35px)}
 @media(max-width:900px){.hero{height:calc(100svh - 35px)}}
 @media(max-width:640px){.hero{height:calc(100svh - 35px);min-height:760px;max-height:900px}}
+/* Larger header badge */
+.brand img{width:68px;height:68px}
+@media(max-width:640px){.brand img{width:54px;height:54px}}
 
