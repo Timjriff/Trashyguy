@@ -29,4 +29,7 @@ nav a:hover{color:var(--green)}
 /* Larger header badge */
 .brand img{width:68px;height:68px}
 @media(max-width:640px){.brand img{width:54px;height:54px}}
+/* Slightly larger header badge */
+.brand img{width:76px;height:76px}
+@media(max-width:640px){.brand img{width:60px;height:60px}}
 
